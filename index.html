@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Sankeerth Kohirkar — Computer Vision Engineer</title>
+<title>Sankeerth Kohirkar — Computer Vision &amp; AI Engineer</title>
+<meta name="description" content="Computer Vision &amp; AI Engineer in Bengaluru. Production YOLO detection, segmentation and tracking on live camera streams, and LangGraph agents."/>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -286,7 +287,7 @@
   .identity-card h3 { font-family:var(--mono); font-size:0.78rem; color:var(--accent); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.8rem; }
   .identity-card p { font-size:0.9rem; color:#7a8898; line-height:1.75; }
 
-  #whyme { background:var(--bg2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:6rem 0; }
+  #impact { background:var(--bg2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:6rem 0; }
   .whyme-inner { max-width:1100px; margin:0 auto; padding:0 4rem; }
   .whyme-intro { color:#a0adb8; font-size:1rem; max-width:640px; margin-bottom:2.5rem; line-height:1.85; }
   .whyme-row { display:grid; grid-template-columns:48px 220px 1fr 150px; gap:2rem; align-items:start; padding:1.8rem 0; border-bottom:1px solid var(--border); transition:background 0.2s; border-radius:4px; }
@@ -632,6 +633,13 @@
     .hero-metrics { gap: 1.5rem; flex-wrap: wrap; }
     h1 { font-size: 2.2rem; }
   }
+
+  .project-link { font-family: var(--mono); font-size: 0.75rem; color: var(--accent2); text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; }
+  .project-link:hover { color: var(--accent); }
+  @media (max-width: 768px) {
+    .nav-links { overflow-x: auto; white-space: nowrap; gap: 1rem; max-width: 70vw; }
+    .hero-metrics > div { min-width: 40%; }
+  }
 </style>
 </head>
 <body>
@@ -640,45 +648,46 @@
   <span class="nav-logo">SK.dev</span>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
-    <li><a href="#identity">Engineering</a></li>
-    <li><a href="#whyme">Why Me</a></li>
-    <li><a href="#skills">Skills</a></li>
+    <li><a href="#impact">Impact</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-tag fade-up delay-1">Available for opportunities · Apr 2026</div>
+  <div class="hero-tag fade-up delay-1">Open to new roles · 30-day notice</div>
   <h1 class="fade-up delay-2">
     Sankeerth<br><span>Kohirkar</span><span class="cursor"></span>
   </h1>
   <p class="hero-sub fade-up delay-3">
-    Computer Vision Engineer with hands-on experience building real-time image processing
-    and object detection systems. ECE background + CV expertise — hardware-aware by default.
+    Computer Vision &amp; AI Engineer. I ship production vision systems for industrial clients:
+    real-time detection, segmentation and tracking on live camera streams, plus LLM agents that
+    turn that vision data into answers.
   </p>
   <div class="hero-cta fade-up delay-4">
     <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="Sankeerth_Kohirkar_Resume_Computer_Vision.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download Resume</a>
     <a href="mailto:sankeerthkohirkar@gmail.com" class="btn btn-outline">Get in Touch</a>
   </div>
   <div class="hero-metrics fade-up delay-5">
     <div>
-      <div class="metric-val">3+</div>
-      <div class="metric-label">Projects Shipped</div>
+      <div class="metric-val">99%+</div>
+      <div class="metric-label">Count accuracy vs manual counts</div>
     </div>
     <div>
-      <div class="metric-val">2</div>
-      <div class="metric-label">Engineering Internships</div>
+      <div class="metric-val">0.97 / 0.98</div>
+      <div class="metric-label">Precision / recall on live RTSP</div>
     </div>
     <div>
-      <div class="metric-val" style="font-size:1.1rem; line-height:1.6;">Python · C++<br>PyTorch · NumPy</div>
-      <div class="metric-label">Primary Stack</div>
+      <div class="metric-val">65%</div>
+      <div class="metric-label">Lower CPU latency (ONNX + INT8)</div>
     </div>
     <div>
-      <div class="metric-val" style="font-size:1.1rem; line-height:1.6;">OpenCV · YOLOv8<br>TensorRT · ONNX</div>
-      <div class="metric-label">Core CV Tooling</div>
+      <div class="metric-val">1+ yr</div>
+      <div class="metric-label">Industry experience</div>
     </div>
   </div>
 </section>
@@ -693,37 +702,41 @@
   <div class="about-grid">
     <div class="about-text">
       <p>
-        I hold a degree in <strong>Electronics and Communication Engineering</strong> from
-        Manipal Institute of Technology Bengaluru, specialising in computer vision and real-time
-        image processing systems.
+        I'm an <strong>Associate AI Engineer at Wisewit Solutions</strong>, where I build and deploy
+        computer vision systems on live CCTV and RTSP streams for industrial clients, and LLM agent
+        workflows on top of that vision data.
       </p>
       <p>
-        Currently interning at <strong>Panasonic</strong>, where I build an object dimension
-        measurement system using OpenCV — handling camera calibration, contour extraction,
-        perspective correction, and robustness testing under varying lighting conditions.
+        Before that, I spent 8 months as a <strong>Computer Vision Intern at Panasonic</strong>,
+        building a real-time object dimension measurement system in OpenCV (C++ and Python) on
+        embedded manufacturing hardware.
       </p>
       <p>
-        My ECE background gives me a hardware-aware lens that most CV engineers don't have.
-        I think about edge deployment constraints, real-time latency, and system-level integration
-        from day one — not as an afterthought.
+        I hold a B.Tech in <strong>Electronics and Communication Engineering</strong> from Manipal
+        Institute of Technology Bengaluru. The ECE background shows up in how I work: I think about
+        latency, edge hardware and what happens when a stream drops, not just model accuracy.
       </p>
       <p>
-        I'm actively seeking full-time roles in <strong>computer vision, ADAS perception,
-        industrial AI, or embedded vision systems</strong>.
+        I'm looking for full-time roles in <strong>computer vision, applied ML and AI engineering</strong>,
+        especially where models ship to real users.
       </p>
     </div>
     <div class="about-details">
       <div class="detail-row">
+        <span class="detail-key">Role</span>
+        <span class="detail-val">Associate AI Engineer · Wisewit Solutions</span>
+      </div>
+      <div class="detail-row">
         <span class="detail-key">Location</span>
-        <span class="detail-val">Bengaluru, India · Open to relocation & remote</span>
+        <span class="detail-val">Bengaluru, India</span>
       </div>
       <div class="detail-row">
         <span class="detail-key">Degree</span>
-        <span class="detail-val">B.Tech ECE — MIT Bengaluru</span>
+        <span class="detail-val">B.Tech ECE · Manipal Institute of Technology, 2026</span>
       </div>
       <div class="detail-row">
         <span class="detail-key">Status</span>
-        <span class="detail-val">Actively interviewing · Available immediately</span>
+        <span class="detail-val">Open to new roles · 30-day notice</span>
       </div>
       <div class="detail-row">
         <span class="detail-key">Email</span>
@@ -737,200 +750,40 @@
   </div>
 </section>
 
-<!-- ENGINEERING IDENTITY -->
-<section id="identity">
-  <div class="section-header">
-    <span class="section-num">02</span>
-    <h2>Engineering Identity</h2>
-    <div class="section-line"></div>
-  </div>
-  <p class="identity-intro">My path into computer vision came through electronics engineering — not a software bootcamp. That means the work I do sits at the intersection of hardware constraints and visual intelligence. It's a combination that shapes how I approach problems, and one that's <strong>uncommon at this stage of a career.</strong></p>
-  <div class="identity-grid">
-    <div class="identity-card">
-      <h3>Hardware Context</h3>
-      <p>An ECE background means deployment constraints — memory bandwidth, real-time latency, edge hardware — are part of how I frame a problem from the start. It changes what questions I ask before writing any code.</p>
-    </div>
-    <div class="identity-card">
-      <h3>Production Exposure at Panasonic</h3>
-      <p>Working on a live dimension measurement system has meant dealing with the practical side of CV — lighting variation, calibration drift, deployment consistency. Lab accuracy and field reliability are different things.</p>
-    </div>
-    <div class="identity-card">
-      <h3>C++ and Python as Primary Languages</h3>
-      <p>Working in both C++ and Python reflects how CV development actually works — prototyping and training in Python, performance-critical deployment in C++. Having hands-on experience in both means less friction moving between the two in a production environment.</p>
-    </div>
-    <div class="identity-card">
-      <h3>Pipeline Familiarity</h3>
-      <p>Having built end-to-end — from preprocessing and model inference through distance estimation and metric evaluation — means I understand what each stage contributes and where things can go wrong. That context is useful in practice.</p>
-    </div>
-  </div>
-</section>
-
-<!-- WHY ME -->
-<section id="whyme">
+<!-- IMPACT -->
+<section id="impact">
   <div class="whyme-inner">
     <div class="section-header">
-      <span class="section-num">03</span>
-      <h2>Why Me</h2>
+      <span class="section-num">02</span>
+      <h2>Impact</h2>
       <div class="section-line"></div>
     </div>
-    <p class="whyme-intro">A few things that distinguish my profile at this stage — not as superlatives, but as context for what I bring to a team.</p>
+    <p class="whyme-intro">What I've shipped, in numbers.</p>
     <div class="whyme-list">
       <div class="whyme-row">
         <span class="whyme-num">01</span>
-        <div class="whyme-title">C++ and Python, not just Python</div>
-        <div class="whyme-desc">Many CV candidates at this level work exclusively in Python. Having practical experience in both C++ and Python — with OpenCV across both — is relevant for roles where deployment performance matters and the full stack spans both languages.</div>
-        <div class="whyme-badge"><span class="verified-tag">Verified @ Panasonic</span></div>
+        <div class="whyme-title">Over 99% count accuracy in production</div>
+        <div class="whyme-desc">YOLOv8 instance segmentation counting product on a live CCTV line, with mask-based de-duplication and NMS tuning. Validated against manual counts across about 500 test iterations.</div>
+        <div class="whyme-badge"><span class="verified-tag">Wisewit · Production</span></div>
       </div>
       <div class="whyme-row">
         <span class="whyme-num">02</span>
-        <div class="whyme-title">Exposure to both hardware and software</div>
-        <div class="whyme-desc">SoC bridge design at Maven Silicon, PCB integration for robotics, ARM microcontrollers — alongside CV work. It's not deep expertise in either direction, but the overlap informs how I think about systems where software runs close to hardware.</div>
-        <div class="whyme-badge"><span class="verified-tag">Verified @ Maven Silicon</span></div>
+        <div class="whyme-title">0.97 precision, 0.98 recall on live video</div>
+        <div class="whyme-desc">YOLOv8n + ByteTrack carton counter on RTSP streams, with directional line-crossing, stream auto-reconnect and automated daily reports.</div>
+        <div class="whyme-badge"><span class="verified-tag">Wisewit · Production</span></div>
       </div>
       <div class="whyme-row">
         <span class="whyme-num">03</span>
-        <div class="whyme-title">Some real-world deployment experience</div>
-        <div class="whyme-desc">Robustness testing, lighting variation, calibration accuracy — these came up during the Panasonic work. It's a limited but concrete introduction to the difference between a working prototype and something that holds up in use.</div>
-        <div class="whyme-badge"><span class="verified-tag">Production Deployed</span></div>
+        <div class="whyme-title">65% faster, 70% less memory</div>
+        <div class="whyme-desc">Took a LayoutLMv3 document-extraction model to about 110 ms on CPU with ONNX Runtime and INT8 quantization, and shipped it as a Docker service.</div>
+        <div class="whyme-badge"><span class="verified-tag">Optimization</span></div>
       </div>
       <div class="whyme-row">
         <span class="whyme-num">04</span>
-        <div class="whyme-title">Built a pipeline, not just a model</div>
-        <div class="whyme-desc">The YOLO project covered the full scope — data preparation, model selection, inference, distance estimation, and evaluation. Working across all of it gives a clearer picture of where complexity actually lives in a CV system.</div>
-        <div class="whyme-badge"><span class="verified-tag">See Projects</span></div>
+        <div class="whyme-title">Sub-millimetre measurement accuracy</div>
+        <div class="whyme-desc">Camera calibration and reference-based scaling for a real-time OpenCV dimension measurement system on embedded manufacturing hardware.</div>
+        <div class="whyme-badge"><span class="verified-tag">Panasonic</span></div>
       </div>
-      <div class="whyme-row">
-        <span class="whyme-num">05</span>
-        <div class="whyme-title">Team experience in a technical context</div>
-        <div class="whyme-desc">Leading the electronics team at the Robotics Club involved coordinating under time pressure and making decisions with incomplete information — useful context for working in a team on applied engineering problems.</div>
-        <div class="whyme-badge"><span class="verified-tag">MIT Bengaluru</span></div>
-      </div>
-      <div class="whyme-row">
-        <span class="whyme-num">06</span>
-        <div class="whyme-title">Two internships before graduating</div>
-        <div class="whyme-desc">VLSI at Maven Silicon and CV at Panasonic covered different domains within the same stack. The breadth is modest, but having worked in both hardware design and vision systems provides more reference points than a single placement typically would.</div>
-        <div class="whyme-badge"><span class="verified-tag">Both Verified</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="skills-inner">
-    <div class="section-header">
-      <span class="section-num">04</span>
-      <h2>Skills</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="skills-grid">
-
-      <!-- CV Core -->
-      <div class="skill-card">
-        <div class="skill-card-title">Computer Vision</div>
-        <div class="skill-tags">
-          <span class="tag">OpenCV</span>
-          <span class="tag">YOLO</span>
-          <span class="tag">Camera Calibration</span>
-          <span class="tag">Object Detection</span>
-          <span class="tag">Contour Analysis</span>
-          <span class="tag">Edge Detection</span>
-          <span class="tag">Perspective Correction</span>
-          <span class="tag">Distance Estimation</span>
-          <span class="tag">Image Segmentation</span>
-          <span class="tag">Feature Extraction</span>
-        </div>
-      </div>
-
-      <!-- Deep Learning & ML -->
-      <div class="skill-card">
-        <div class="skill-card-title">Deep Learning & ML</div>
-        <div class="skill-tags">
-          <span class="tag">PyTorch</span>
-          <span class="tag">TensorFlow</span>
-          <span class="tag">CNN Architectures</span>
-          <span class="tag">Transfer Learning</span>
-          <span class="tag">Model Fine-Tuning</span>
-          <span class="tag">Data Augmentation</span>
-          <span class="tag">mAP / Precision / Recall</span>
-          <span class="tag">Inference Latency</span>
-        </div>
-      </div>
-
-      <!-- Programming — CV focused -->
-      <div class="skill-card">
-        <div class="skill-card-title">Programming</div>
-        <div class="skill-tags">
-          <span class="tag">Python</span>
-          <span class="tag">C++</span>
-          <span class="tag">NumPy</span>
-          <span class="tag">OpenCV-Python</span>
-          <span class="tag">Matplotlib</span>
-          <span class="tag">Scikit-learn</span>
-          <span class="tag">C</span>
-          <span class="tag">MATLAB</span>
-        </div>
-      </div>
-
-      <!-- CV Tools & Platforms -->
-      <div class="skill-card">
-        <div class="skill-card-title">CV Tools & Platforms</div>
-        <div class="skill-tags">
-          <span class="tag">Roboflow</span>
-          <span class="tag">LabelImg</span>
-          <span class="tag">CVAT</span>
-          <span class="tag">TensorRT</span>
-          <span class="tag">ONNX</span>
-          <span class="tag">Jupyter Notebook</span>
-          <span class="tag">Git</span>
-          <span class="tag">VS Code</span>
-        </div>
-      </div>
-
-      <!-- Embedded & Edge Vision -->
-      <div class="skill-card">
-        <div class="skill-card-title">Embedded & Edge Vision</div>
-        <div class="skill-tags">
-          <span class="tag">ARM Microprocessors</span>
-          <span class="tag">ESP32</span>
-          <span class="tag">Real-Time Systems</span>
-          <span class="tag">Edge Deployment</span>
-          <span class="tag">Model Quantization</span>
-          <span class="tag">Low-Latency Pipelines</span>
-          <span class="tag">Embedded C</span>
-        </div>
-      </div>
-
-      <!-- Domain Knowledge -->
-      <div class="skill-card">
-        <div class="skill-card-title">Domain Knowledge</div>
-        <div class="skill-tags">
-          <span class="tag">Image Processing</span>
-          <span class="tag">Sensor Fusion</span>
-          <span class="tag">ADAS Perception</span>
-          <span class="tag">Industrial Vision</span>
-          <span class="tag">Safety-Critical Systems</span>
-          <span class="tag">SoC Integration</span>
-          <span class="tag">Signal Integrity</span>
-        </div>
-      </div>
-
-      <!-- Currently Exploring -->
-      <div class="skill-card exploring-card">
-        <div class="skill-card-title">Currently Exploring</div>
-        <div class="skill-tags">
-          <span class="tag">TensorRT</span>
-          <span class="tag">CUDA</span>
-          <span class="tag">Model Quantisation</span>
-          <span class="tag">Model Pruning</span>
-          <span class="tag">ONNX Runtime</span>
-          <span class="tag">Depth Estimation</span>
-          <span class="tag">ViT / DETR</span>
-          <span class="tag">Semantic Segmentation</span>
-          <span class="tag">Transformer-based CV</span>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -938,26 +791,25 @@
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="section-header">
-    <span class="section-num">05</span>
+    <span class="section-num">03</span>
     <h2>Experience</h2>
     <div class="section-line"></div>
   </div>
   <div class="exp-list">
     <div class="exp-card featured">
-      <span class="exp-badge">Active</span>
+      <span class="exp-badge">Current</span>
       <div class="exp-header">
         <div class="exp-dot"></div>
         <div>
-          <div class="exp-role">Computer Vision Intern</div>
-          <div class="exp-company">Panasonic</div>
-          <div class="exp-date">Dec 2025 – Ongoing</div>
+          <div class="exp-role">Associate AI Engineer</div>
+          <div class="exp-company">Wisewit Solutions Pvt Ltd</div>
+          <div class="exp-date">Aug 2026 – Present</div>
         </div>
       </div>
       <ul class="exp-bullets">
-        <li>Designed and implemented a real-time object dimension measurement system using OpenCV.</li>
-        <li>Built preprocessing pipeline — edge detection, contour extraction, and perspective correction.</li>
-        <li>Implemented camera calibration and reference-based scaling for accurate physical measurement conversion.</li>
-        <li>Evaluated system robustness under varying lighting and camera conditions for deployment stability.</li>
+        <li>Built a CCTV analytics dashboard (FastAPI, WebSocket, SQLite) on YOLOv8s-seg instance segmentation running on a GPU server; over 99% count accuracy against manual counts.</li>
+        <li>Deployed YOLOv8n with ByteTrack on live RTSP video streams (precision 0.97, recall 0.98) with line-crossing logic, event logging, auto-reconnect and daily reports.</li>
+        <li>Built a LangGraph supervisor with Text-to-MongoDB agents that answer natural-language root-cause questions over computer-vision event data, with read-only query validation, self-correcting retries and FFmpeg evidence clips.</li>
       </ul>
     </div>
 
@@ -965,15 +817,29 @@
       <div class="exp-header">
         <div class="exp-dot blue"></div>
         <div>
+          <div class="exp-role">Computer Vision Intern</div>
+          <div class="exp-company">Panasonic · Bengaluru</div>
+          <div class="exp-date">Dec 2025 – Jul 2026</div>
+        </div>
+      </div>
+      <ul class="exp-bullets">
+        <li>Built a real-time object dimension measurement system using OpenCV (C++, Python) on embedded manufacturing hardware.</li>
+        <li>Implemented edge detection, contour extraction and perspective correction, plus camera calibration and reference-based scaling for sub-millimetre accuracy.</li>
+        <li>Benchmarked system performance across lighting conditions for deployment stability.</li>
+      </ul>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-dot gray"></div>
+        <div>
           <div class="exp-role">VLSI Design Intern</div>
-          <div class="exp-company">Maven Silicon</div>
+          <div class="exp-company">Maven Silicon · Bengaluru</div>
           <div class="exp-date">Jan 2025 – Feb 2025</div>
         </div>
       </div>
       <ul class="exp-bullets">
-        <li>Designed and verified AMBA-compliant AHB-to-APB bridge for SoC interconnect integration.</li>
-        <li>Worked on clock domain synchronization and protocol timing validation.</li>
-        <li>Gained exposure to hardware implementation constraints and system-level architecture.</li>
+        <li>Designed and verified an AMBA AHB-to-APB bridge in Verilog, including clock-domain synchronisation and timing validation.</li>
       </ul>
     </div>
 
@@ -982,13 +848,12 @@
         <div class="exp-dot gray"></div>
         <div>
           <div class="exp-role">Electronics Head</div>
-          <div class="exp-company">Autonomous Robotics Club · MIT Bengaluru</div>
+          <div class="exp-company">Autonomous Robotics Club · Manipal Institute of Technology</div>
           <div class="exp-date">Oct 2022 – Aug 2023</div>
         </div>
       </div>
       <ul class="exp-bullets">
-        <li>Led electronics team for sensor, power, and control PCB integration in autonomous robotic systems.</li>
-        <li>Ensured signal integrity and real-time system responsiveness during competition deployments.</li>
+        <li>Led the electronics team for sensor, power and control PCB integration in autonomous robots.</li>
       </ul>
     </div>
   </div>
@@ -998,64 +863,208 @@
 <section id="projects">
   <div class="projects-inner">
     <div class="section-header">
-      <span class="section-num">06</span>
+      <span class="section-num">04</span>
       <h2>Projects</h2>
       <div class="section-line"></div>
     </div>
     <div class="projects-grid">
 
-      <!-- Project 1 -->
+      <div class="project-card" style="border-color: rgba(0,200,150,0.25);">
+        <div class="project-icon">Industry · Computer Vision</div>
+        <div class="project-name">Shrimp Count/Kg System</div>
+        <div class="project-desc">
+          CCTV analytics dashboard backed by YOLOv8s-seg instance segmentation on a GPU server.
+          Automated frame capture, mask-based de-duplication, colour filtering and NMS tuning reach
+          <span class="project-metric">over 99% count accuracy</span> against manual counts across
+          about 500 test iterations.
+        </div>
+        <div class="project-stack">
+          <span class="tag accent">YOLOv8-seg</span>
+          <span class="tag accent">FastAPI</span>
+          <span class="tag">WebSocket</span>
+          <span class="tag">SQLite</span>
+        </div>
+      </div>
+
+      <div class="project-card" style="border-color: rgba(0,200,150,0.25);">
+        <div class="project-icon">Industry · Video Analytics</div>
+        <div class="project-name">Carton Box Counting System</div>
+        <div class="project-desc">
+          YOLOv8n with ByteTrack on live RTSP video streams, with directional line-crossing logic,
+          SQLite event logging, stream auto-reconnect and automated daily reports.
+          <span class="project-metric">Precision 0.97, recall 0.98.</span>
+        </div>
+        <div class="project-stack">
+          <span class="tag accent">YOLOv8</span>
+          <span class="tag accent">ByteTrack</span>
+          <span class="tag">RTSP</span>
+          <span class="tag">OpenCV</span>
+        </div>
+      </div>
+
+      <div class="project-card" style="border-color: rgba(0,200,150,0.25);">
+        <div class="project-icon">Industry · Agentic AI</div>
+        <div class="project-name">Agentic LLM Analytics System</div>
+        <div class="project-desc">
+          LangGraph supervisor with Text-to-MongoDB agents that answer natural-language root-cause
+          questions over computer-vision event data. Read-only query validation, self-correcting
+          retries and <span class="project-metric">FFmpeg evidence clips</span> attached to answers.
+        </div>
+        <div class="project-stack">
+          <span class="tag accent">LangGraph</span>
+          <span class="tag accent">MongoDB</span>
+          <span class="tag">LLM Agents</span>
+          <span class="tag">FFmpeg</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">Document AI · Optimization</div>
+        <div class="project-name">Intelligent Document Processing Pipeline</div>
+        <div class="project-desc">
+          End-to-end LayoutLMv3 pipeline for structured extraction from document scans, with
+          bilateral filtering, deskewing and adaptive binarization. Cut CPU latency by
+          <span class="project-metric">65% (to ~110 ms)</span> and memory by
+          <span class="project-metric">70%</span> with ONNX Runtime and INT8 quantization.
+        </div>
+        <div class="project-stack">
+          <span class="tag accent">LayoutLMv3</span>
+          <span class="tag accent">ONNX Runtime</span>
+          <span class="tag">INT8</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">Computer Vision · Safety AI</div>
+        <div class="project-name">SmartSite Hazard Safety Detection System</div>
+        <div class="project-desc">
+          Custom YOLOv8 model trained on a labelled dataset of <span class="project-metric">~800 images</span>
+          (Roboflow) to detect <span class="project-metric">4 violation classes</span>: missing PPE,
+          restricted-zone intrusions and unsafe proximity, with live RTSP alerts.
+        </div>
+        <div class="project-stack">
+          <span class="tag accent">YOLOv8</span>
+          <span class="tag accent">OpenCV</span>
+          <span class="tag">Roboflow</span>
+        </div>
+        <a class="project-link" href="https://github.com/sankeerthkohirkar/Smartsite-hazard-detection" target="_blank" rel="noopener">View code →</a>
+      </div>
+
       <div class="project-card">
         <div class="project-icon">Computer Vision · Deep Learning</div>
-        <div class="project-name">Real-Time Object Detection & Distance Estimation</div>
+        <div class="project-name">Real-Time Object Detection &amp; Distance Estimation</div>
         <div class="project-desc">
-          Implemented a YOLO-based object detection pipeline for real-time inference.
-          Integrated geometric modelling and camera calibration for accurate distance estimation.
-          Achieved <span class="project-metric">~25 FPS</span> on CPU, evaluated at <span class="project-metric">mAP@0.5 of ~76%</span>, with latency benchmarked across varying input resolutions.
+          YOLOv8 multi-object detection with camera calibration for monocular distance estimation.
+          About <span class="project-metric">25 FPS on CPU</span> at
+          <span class="project-metric">mAP@0.5 of ~76%</span>, with latency benchmarked across input resolutions.
         </div>
         <div class="project-stack">
           <span class="tag accent">C++</span>
           <span class="tag accent">Python</span>
-          <span class="tag accent">OpenCV</span>
-          <span class="tag">YOLO</span>
+          <span class="tag">YOLOv8</span>
           <span class="tag">Camera Calibration</span>
         </div>
+        <a class="project-link" href="https://github.com/sankeerthkohirkar/yolo-distance-estimation" target="_blank" rel="noopener">View code →</a>
       </div>
 
-      <!-- Project 2 -->
-      <div class="project-card">
-        <div class="project-icon">Hardware · RTL Design</div>
-        <div class="project-name">AHB-to-APB Bridge Design</div>
-        <div class="project-desc">
-          Designed and verified an AMBA-compliant AHB-to-APB bridge with proper clock domain
-          synchronization. Validated protocol timing and data transfer reliability across bus interfaces — covering <span class="project-metric">read, write, and idle transfer</span> scenarios in an SoC context.
-        </div>
-        <div class="project-stack">
-          <span class="tag accent">Verilog</span>
-          <span class="tag accent">AMBA</span>
-          <span class="tag">RTL Verification</span>
-          <span class="tag">SoC Design</span>
-        </div>
-      </div>
+    </div>
+  </div>
+</section>
 
-      <!-- Project 3 — SmartSite Hazard Safety -->
-      <div class="project-card" style="border-color: rgba(0,200,150,0.25);">
-        <div class="project-icon">Computer Vision · Safety AI</div>
-        <div class="project-name">SmartSite Hazard Safety Detection System</div>
-        <div class="project-desc">
-          Real-time CV pipeline detecting <span class="project-metric">4 violation classes</span> — missing PPE (helmets, vests), restricted zone intrusions, and unsafe proximity events. Custom YOLOv8 model trained on <span class="project-metric">~800 annotated images</span> via Roboflow with alert triggering for live monitoring deployments.
-        </div>
-        <div class="project-stack">
-          <span class="tag accent">Python</span>
-          <span class="tag accent">YOLOv8</span>
-          <span class="tag accent">OpenCV</span>
-          <span class="tag">Roboflow</span>
-          <span class="tag">PPE Detection</span>
-          <span class="tag">Real-Time Alerts</span>
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-inner">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2>Skills</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-card-title">Computer Vision</div>
+        <div class="skill-tags">
+          <span class="tag">OpenCV</span>
+          <span class="tag">YOLOv8</span>
+          <span class="tag">Object Detection</span>
+          <span class="tag">Instance Segmentation</span>
+          <span class="tag">Object Tracking (ByteTrack)</span>
+          <span class="tag">Camera Calibration</span>
+          <span class="tag">Image Processing</span>
+          <span class="tag">Contour Analysis</span>
+          <span class="tag">Perspective Correction</span>
         </div>
       </div>
 
+      <div class="skill-card">
+        <div class="skill-card-title">Deep Learning &amp; ML</div>
+        <div class="skill-tags">
+          <span class="tag">PyTorch</span>
+          <span class="tag">TensorFlow</span>
+          <span class="tag">scikit-learn</span>
+          <span class="tag">LayoutLMv3</span>
+          <span class="tag">Transfer Learning</span>
+          <span class="tag">Data Labelling (Roboflow)</span>
+          <span class="tag">mAP / Precision / Recall</span>
+        </div>
+      </div>
 
+      <div class="skill-card">
+        <div class="skill-card-title">Optimization &amp; Deployment</div>
+        <div class="skill-tags">
+          <span class="tag">ONNX Runtime</span>
+          <span class="tag">INT8 Quantization</span>
+          <span class="tag">Edge &amp; Embedded Deployment</span>
+          <span class="tag">Docker</span>
+          <span class="tag">RTSP Streams</span>
+          <span class="tag">FFmpeg</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-title">LLM &amp; Agents</div>
+        <div class="skill-tags">
+          <span class="tag">LangGraph</span>
+          <span class="tag">LLM Agents</span>
+          <span class="tag">Text-to-MongoDB</span>
+          <span class="tag">RAG</span>
+          <span class="tag">Embeddings</span>
+          <span class="tag">Prompt Engineering</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-title">Programming &amp; Backend</div>
+        <div class="skill-tags">
+          <span class="tag">Python</span>
+          <span class="tag">C++</span>
+          <span class="tag">C</span>
+          <span class="tag">SQL</span>
+          <span class="tag">NumPy</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">WebSocket</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Git</span>
+          <span class="tag">Linux</span>
+        </div>
+      </div>
+
+      <div class="skill-card exploring-card">
+        <div class="skill-card-title">Currently Exploring</div>
+        <div class="skill-tags">
+          <span class="tag">TensorRT</span>
+          <span class="tag">CUDA</span>
+          <span class="tag">Model Pruning</span>
+          <span class="tag">Depth Estimation</span>
+          <span class="tag">ViT / DETR</span>
+          <span class="tag">Vision-Language Models</span>
+        </div>
+      </div>
 
     </div>
   </div>
@@ -1064,28 +1073,22 @@
 <!-- CONTACT -->
 <section id="contact">
   <div class="section-header" style="justify-content: center; text-align: center; flex-direction: column; gap: 0.5rem;">
-    <span class="section-num">07</span>
+    <span class="section-num">06</span>
     <h2 class="contact-title">Let's build something.</h2>
   </div>
   <p class="contact-sub">
-    Open to full-time roles in computer vision, ADAS, embedded AI, and industrial vision systems.<br>
-    Available for relocation and remote opportunities.
+    Open to full-time roles in computer vision, applied ML and AI engineering in Bengaluru.
   </p>
   <div class="contact-links">
-    <a href="mailto:sankeerthkohirkar@gmail.com" class="contact-link">
-      ✉ Email
-    </a>
-    <a href="https://linkedin.com/in/sankeerthkohirkar" class="contact-link" target="_blank">
-      in LinkedIn
-    </a>
-    <a href="https://github.com/sankeerthkohirkar" class="contact-link" target="_blank">
-      ⌥ GitHub
-    </a>
+    <a href="mailto:sankeerthkohirkar@gmail.com" class="contact-link">✉ Email</a>
+    <a href="https://linkedin.com/in/sankeerth-kohirkar-7b29741b9" class="contact-link" target="_blank" rel="noopener">in LinkedIn</a>
+    <a href="https://github.com/sankeerthkohirkar" class="contact-link" target="_blank" rel="noopener">⌥ GitHub</a>
+    <a href="Sankeerth_Kohirkar_Resume_Computer_Vision.pdf" class="contact-link" target="_blank" rel="noopener">↓ Resume</a>
   </div>
 </section>
 
 <footer>
-  <span>Built by Sankeerth Kohirkar · 2026</span>
+  <span>Built by Sankeerth Kohirkar</span>
 </footer>
 
 </body>
